@@ -1,0 +1,13 @@
+musicbot/
+├── bot/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── player.py
+│   ├── queue.py
+│   ├── utils.py
+│   └── bot.py
+├── .env.example
+├── Dockerfile
+├── LICENSE
+├── README.md
+└── requirements.txt
